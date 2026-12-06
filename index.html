@@ -259,10 +259,12 @@ const FIG_MOON = (() => { const cx = 150, cy = 122, R = 84, r = 12; let s = `<sv
 const FIG_CANDLE = `<svg viewBox="0 0 240 230" width="210" role="img" aria-label="ろうそくのほのお"><rect x="96" y="170" width="48" height="54" rx="4" fill="rgba(120,120,150,.25)" stroke="currentColor" stroke-opacity=".5"/><path d="M120 172 V150" stroke="currentColor" stroke-width="3"/><path d="M120 14 C150 70 160 105 160 128 C160 152 142 168 120 168 C98 168 80 152 80 128 C80 105 90 70 120 14Z" fill="rgba(255,214,74,.35)" stroke="#F5A300" stroke-width="2"/><path d="M120 62 C138 100 144 118 144 132 C144 150 133 160 120 160 C107 160 96 150 96 132 C96 118 102 100 120 62Z" fill="rgba(255,150,60,.75)"/><ellipse cx="120" cy="142" rx="11" ry="16" fill="#5A4A6A"/><g fill="currentColor" font-size="16" font-weight="800"><text x="196" y="74">A</text><text x="196" y="118">B</text><text x="196" y="150">C</text></g><g stroke="currentColor" stroke-width="1.5"><path d="M190 69 L152 84"/><path d="M190 113 L138 118"/><path d="M190 145 L128 143"/></g></svg>`;
 
 const WIDS = [
+ {id:"算数-直",sub:"算数",name:"12/5カリテの直し（算数）",pri:"P0",em:"🔥",kai:"第13・14回",note:"12/5のカリテ 56点。速さの単位（秒・分・時、m・km）で3問17点、計算2問、平均の応用"},
+ {id:"国語-直",sub:"国語",name:"12/5カリテの直し（国語）",pri:"P0",em:"🔥",kai:"第13・14回",note:"12/5のカリテ 84点。記述1問と最後の段落分けが白紙、講演／公演、「〜ながら」"},
  {id:"算数-計",sub:"算数",name:"計算（逆算・分数）",pri:"P1",em:"🧮",kai:"毎回",note:"9月以降、計算の得点率は62%（同じ問題の平均77%）。逆算の白紙、帯分数のかけ算、計算の順序"},
  {id:"算数-11",sub:"算数",name:"角柱と円柱",pri:"P1",em:"🧊",kai:"第11回",note:"展開図で底面と高さを取りちがえ（80→正96）。大問5は白紙"},
  {id:"算数-12",sub:"算数",name:"消去算（そろえて解く）",pri:"P1",em:"⚖️",kai:"第12回",note:"基本は全問正解。てんびん型（置きかえ）の大問6が白紙"},
- {id:"算数-13",sub:"算数",name:"速さ",pri:"P2",em:"🏃",kai:"第13回",pre:true,note:"予習：12/5のカリテ前に基本を固める"},
+ {id:"算数-13",sub:"算数",name:"速さ",pri:"P2",em:"🏃",kai:"第13回",pre:true,note:"基本の確認。単位の変換は「12/5カリテの直し」で"},
  {id:"算数-14",sub:"算数",name:"平均",pri:"P2",em:"📊",kai:"第14回",pre:true,note:"予習：平均×個数＝合計 が使えるか"},
  {id:"算数-復",sub:"算数",name:"図形のおさらい",pri:"P3",em:"📐",kai:"第8・9回",note:"総合回は前の範囲も出る。おうぎ形のまわり・30°の三角形"},
  {id:"国語-記",sub:"国語",name:"記述「どういうこと」",pri:"P1",em:"✍️",kai:"毎回",note:"後半（結論）がぬけて 3/12点。10点の記述が白紙"},
@@ -273,15 +275,29 @@ const WIDS = [
  {id:"理科-11",sub:"理科",name:"月",pri:"P1",em:"🌙",kai:"第11回",note:"同じ時刻の月は毎日「東」へ。月の海（暗い部分）"},
  {id:"理科-12",sub:"理科",name:"いろいろな気体",pri:"P3",em:"🫧",kai:"第12回",note:"カリテは全問正解。忘れない程度に"},
  {id:"理科-13",sub:"理科",name:"物の燃え方",pri:"P2",em:"🕯️",kai:"第13回",pre:true,note:"予習：ほのおの3つの部分、燃える条件"},
- {id:"理科-14",sub:"理科",name:"音",pri:"P2",em:"🎵",kai:"第14回",pre:true,note:"予習：高さ・大きさ・速さ（秒速340m）"},
+ {id:"理科-14",sub:"理科",name:"音",pri:"P1",em:"🎵",kai:"第14回",note:"12/5のカリテは48点。試験管をふいたとき音を出すもの（空気）だけ失点"},
  {id:"社会-11",sub:"社会",name:"米づくり",pri:"P2",em:"🌾",kai:"第11回",note:"「有機」栽培が白紙。用語を漢字で"},
  {id:"社会-12",sub:"社会",name:"畑の作物・工芸作物",pri:"P1",em:"🍵",kai:"第12回",note:"輸入の理由の記述が0点。「正しくないもの」の読み落とし"},
  {id:"社会-13",sub:"社会",name:"野菜とくだもの",pri:"P2",em:"🍎",kai:"第13回",pre:true,note:"予習：近郊農業・促成栽培・抑制栽培、くだものの産地"},
- {id:"社会-14",sub:"社会",name:"肉や牛乳をつくる",pri:"P2",em:"🐄",kai:"第14回",pre:true,note:"予習：酪農、シラス台地、根釧台地"},
+ {id:"社会-14",sub:"社会",name:"肉や牛乳をつくる",pri:"P1",em:"🐄",kai:"第14回",note:"12/5のカリテは48点。たまご用のにわとりの産地だけ失点"},
  {id:"社会-都",sub:"社会",name:"川と平野・都道府県",pri:"P2",em:"🗾",kai:"毎回",note:"川と平野の組み合わせ（正答率83%の問題で失点）、橋のルート"},
 ];
 
 const PROBLEMS = [
+/* ================= 12/5 カリテ（下 第13・14回）の直し ================= */
+{id:"zs1",wid:"算数-直",err:"P",lvl:"L1",rate:80,intent:"速さの単位：分速→時速（×60、mをkmに）",type:"number",q:"分速 200m は、時速何km？",ans:"12",accept:["12km","時速12km"],steps:["1時間＝60分 → 200×60＝12000m","12000m＝12km → 時速12km"],why:"時間が長くなる（秒→分→時）と進む道のりは大きくなるから ×60。さいごに m を km に直す（÷1000）。",stumble:"×60 のあと、km に直すのをわすれない。"},
+{id:"zs2",wid:"算数-直",err:"P",lvl:"L2",rate:65,intent:"カリテ 2(4)：秒速5m を時速1.8km と答えた（位取り）",type:"number",q:"秒速 15m は、時速何km？",ans:"54",accept:["54km","時速54km"],steps:["秒→分：15×60＝900m（分速900m）","分→時：900×60＝54000m","54000m＝54km → 時速54km"],why:"秒速→時速は ×60 を2回（×3600）して、÷1000。まとめると「秒速m × 3.6 ＝ 時速km」。",stumble:"たしかめ：秒速15mは自動車くらい。時速5.4kmは歩く速さだから小さすぎる、と気づける。"},
+{id:"zs3",wid:"算数-直",err:"P",lvl:"L2",rate:65,intent:"カリテ 2(3)（白紙）：m と 分 から 時速km を出す",type:"number",q:"900m の道のりを 15分 で歩きました。\n歩く速さは、時速何km？",ans:"3.6",accept:["3.6km","時速3.6km"],steps:["まず分速：900÷15＝分速60m","時速に：60×60＝3600m","3600m＝3.6km → 時速3.6km"],why:"いきなり時速にしなくていい。①そのままの単位で速さを出す → ②単位を変える、の2段でやる。",stumble:"白紙にしない。分速まで書けば、あと1行。"},
+{id:"zs4",wid:"算数-直",err:"P",lvl:"L2",rate:55,intent:"カリテ 3(2)（白紙）：秒でわたる → 分速",type:"number",q:"長さ 330m の橋を、オートバイが 40秒 でわたりました。\nオートバイの速さは、分速何m？（オートバイの長さは考えません）",ans:"495",accept:["495m","分速495m"],steps:["秒速：330÷40＝8.25m","分速に：8.25×60＝495m","（330×60÷40 と1つの式にしてもよい）"],why:"(1)で出した長さを使う(2)は、(1)ができていれば半分おわり。秒速を出して×60。",stumble:"わり切れなくてもあわてない。小数のまま ×60 する。"},
+{id:"zs5",wid:"算数-直",err:"E",lvl:"L2",rate:60,intent:"カリテ 1(2)：小数のわり算で、あまりの小数点をまちがえた",type:"text",q:"47.3 ÷ 3.6 を、商は小数第1位まで求めて、あまりも出しなさい。\n（答え方の例：12.3あまり0.45）",ans:"13.1あまり0.14",accept:["13.1余り0.14","13.1あまり0.14","13.1…0.14","13.1,0.14"],steps:["両方を10倍して 473÷36 と考えて筆算 → 商 13.1","あまりの小数点は「わられる数のもとの小数点」にそろえる → 0.14","たしかめ：3.6×13.1＋0.14＝47.16＋0.14＝47.3"],why:"あまりは、10倍する前の小数点の位置にもどす。たしかめ算（わる数×商＋あまり）をすれば必ず気づける。",stumble:"カリテでは あまりを 0.6 と書いた。正しくは 0.06。小数点の位置だけで6点。"},
+{id:"zs6",wid:"算数-直",err:"P",lvl:"L2",rate:60,leakOk:true,intent:"カリテ 1(3)：分数の逆算",type:"text",q:"□ にあてはまる数は？\n1 1/2 ÷ □ − 1 1/4 ＝ 4 3/4",ans:"1/4",steps:["さいごの「−1 1/4」をもどす：1 1/2÷□＝4 3/4＋1 1/4＝6","□がわる数 → □＝1 1/2÷6","3/2×1/6＝1/4"],why:"分数でも逆算の手順は同じ。①番号をふる ②逆からほどく ③□がわる数なら「わられる数÷答え」。",stumble:"6÷1 1/2 としない（それは4。入れてたしかめると合わない）。"},
+{id:"zs7",wid:"算数-直",err:"P",lvl:"L2",rate:55,intent:"カリテ 6(1)：ねだんが変わるときの平均（合計÷個数）",type:"number",q:"あるお店のたまごは、20個までは 1個 30円、21個目からは 1個 20円です。\n50個買ったとき、1個あたりの平均のねだんは何円？",ans:"24",accept:["24円"],steps:["はじめの20個：30×20＝600円","のこり30個：20×30＝600円","合計1200円 ÷ 50個 ＝ 24円"],why:"平均＝合計÷個数。ねだんがとちゅうで変わるときは、区切って合計を出す。（30＋20）÷2 にしない。",stumble:"21個目から50個目までは「30個」。個数を数えまちがえない。"},
+{id:"zs8",wid:"算数-直",err:"B",lvl:"L3",rate:35,intent:"カリテ 5(2)（白紙）：わすれ物を取りにもどる問題",type:"number",q:"A さんは、家から 1200m はなれた学校まで、いつも分速 60m で歩きます。\nある日、240m 進んだところでわすれ物に気づき、分速 120m で家にもどりました。\n家でわすれ物をさがしてから、分速 120m で走って学校に行くと、いつもと同じ時こくに着きました。\nわすれ物をさがしていたのは何分？",ans:"4",accept:["4分"],steps:["いつも：1200÷60＝20分","この日：歩いた 240÷60＝4分、もどった 240÷120＝2分、走った 1200÷120＝10分 → 合計16分","さがした時間＝20−16＝4分"],why:"「いつもと同じ時こく」＝かかった時間の合計が同じ。動いた時間を全部出して、のこりがさがした時間。",stumble:"長い文は、動きを1つずつ（歩く・もどる・走る）に分けて、時間を横に書いていく。"},
+{id:"zs9",wid:"算数-直",err:"P",lvl:"L4",rate:15,exp:true,intent:"※取れなくてOK。カリテ 6(2)：平均が決まるときの個数",type:"number",q:"あるお店のたまごは、20個までは 1個 30円、21個目からは 1個 20円です。\n何個か買ったら、1個あたりの平均のねだんが 22円 になりました。何個買った？",ans:"100",accept:["100個"],steps:["はじめの20個は 600円。平均22円なら 440円のはず → 160円多い","21個目からは1個20円で、平均より2円ずつ少ない → 160÷2＝80個で つり合う","20＋80＝100個"],why:"平均より多い分を、少ない分でうめる（平均の考え方）。たしかめ：600＋20×80＝2200、2200÷100＝22。",stumble:"取れなくて当たり前の問題。(1)を正しく取るほうが大事。"},
+{id:"zk1",wid:"国語-直",err:"K",lvl:"L1",rate:70,intent:"カリテで「公演」と書いた同音異義語",type:"choice",q:"「作家のコウエンを聞きに行く。」の「コウエン」は？",choices:["公演","講演","公園"],ansIdx:1,steps:["講演＝大ぜいの前で話をすること（聞くもの）","公演＝劇・音楽などを見せること（見るもの）"],why:"同音異義語は、文の中の動き（聞く・見る）で決める。「講」は「講義」の講＝話して教える。",stumble:""},
+{id:"zk2",wid:"国語-直",err:"K",lvl:"L1",rate:65,intent:"カリテで「どちらでもない」と答えた「〜ながら」",type:"choice",q:"「危険だと分かっていながら、その道を選んだ。」\nこの「ながら」は、前と後ろをどう結んでいる？",choices:["順接（だから）","逆接（のに）","どちらでもない"],ansIdx:1,steps:["「分かっているのに、選んだ」と言いかえられる → 逆接","「歩きながら話す」の「ながら」は同時（順接でも逆接でもない）"],why:"「のに」に言いかえて意味が通れば逆接。「ながら」には2つの使い方がある。",stumble:""},
+{id:"zk3",wid:"国語-直",err:"B",lvl:"L2",rate:55,intent:"カリテ 問六（8点・白紙）：「それ」が指す考えを書く",type:"long",passage:"足が速くないとサッカーは楽しめない、と思っている人がいます。しかし、それは大きな誤解（ごかい）です。",q:"「それ」は、どのような考えを指していますか。30字以内で書きなさい。",model:"足が速くないとサッカーは楽しめないという考え。",rubric:["「足が速くないとサッカーは楽しめない」が入っている","文の終わりが「〜という考え。」になっている"],steps:["「それ」→ すぐ前の文を見る","「どのような考え」と聞かれている → 文末は「〜という考え。」","前の文をそのまま使って、文末だけ合わせる"],why:"カリテではこの形の8点が白紙だった。直前の1文＋文末で書ける。同じテストの別の記述2問は満点だったから、書く力はある。",stumble:"記述は、選択問題より先に1行書く。"},
+{id:"zk4",wid:"国語-直",err:"B",lvl:"L2",rate:50,intent:"カリテ 問十一（6点・白紙）：文章を2つに分ける",type:"choice",q:"ある説明文は、次のような段落でできています。\n①② SNSの便利なところ\n③ SNSで起こる問題\n④ ただし、SNSそのものが悪いわけではない\n⑤ 「相手の身になる」とはどういうことか\n⑥ そのために、わたしたちができること\n前半「SNSの話」と、後半「相手の身になる話」に分けると、後半はどこから？",choices:["③段落","④段落","⑤段落","⑥段落"],ansIdx:2,steps:["各段落の話題を一言でメモする","④は SNS の話のまとめ → まだ前半","⑤で新しい話題（「〜とは」の説明）が始まる → 後半は⑤から"],why:"分かれ目は、話題が変わるところ。「〜とは」「では」「ところで」で始まる段落に注目。",stumble:"最後の問題でも、記号は必ず書く。空らんは0点、書けば当たるかもしれない。"},
 /* ================= 算数-計 計算（逆算・分数） ================= */
 {id:"ak1",wid:"算数-計",err:"P",lvl:"L1",rate:92,intent:"逆算の基本：計算の順番に番号をふり、逆からほどく",type:"number",q:"□ にあてはまる数は？\n□ × 6 ＋ 18 ＝ 60",ans:"7",steps:["計算の順番：①×6 → ②＋18","逆からほどく：60−18＝42","42÷6＝7"],why:"逆算は「さいごにした計算」から順にもどす。番号をふると迷わない。",stumble:"たしかめ：7×6＋18＝60。入れてみて合えばOK。"},
 {id:"ak2",wid:"算数-計",err:"P",lvl:"L2",rate:75,intent:"□が「わる数」の位置にある逆算",type:"number",q:"□ にあてはまる数は？\n200 −（84 ÷ □ ＋ 5）× 8 ＝ 104",ans:"12",steps:["（　）×8 をかたまりと見る：200−（かたまり）＝104 → かたまり＝200−104＝96","（84÷□＋5）×8＝96 → 84÷□＋5＝96÷8＝12","84÷□＝12−5＝7","□＝84÷7＝12"],why:"「200−△＝104」の△は 200−104。ひかれる数−答え＝ひく数。",stumble:"さいごは 84÷7。「□がわる数」のときは、わられる数÷答え。"},
@@ -392,6 +408,8 @@ const PROBLEMS = [
 {id:"r13f",wid:"理科-13",err:"K",lvl:"L3",rate:50,intent:"ろうが燃えるしくみ（気体になって燃える）",type:"choice",q:"ろうそくの火をふき消した直後、しんから出る白いけむりに火を近づけると？",choices:["けむりに火がつき、ろうそくにまた火がつく","何も起こらない","けむりが黒くなる"],ansIdx:0,steps:["ろうは、とけて液体→しんをのぼって気体になり、その気体が燃える","白いけむり＝ろうの気体が冷えて、小さなつぶになったもの → 燃える"],why:"固体のろうがそのまま燃えるのではなく、気体になったろうが燃えている。",stumble:""},
 
 /* ================= 理科-14 音（予習） ================= */
+{id:"r14g",wid:"理科-14",err:"K",lvl:"L1",rate:70,intent:"カリテで「水」と答えた問題：ふくと何が音を出す？",type:"choice",q:"水を入れた試験管の口を、横からふいて音を出しました。\n音を出している（振動している）のは？",choices:["中の水","ガラスと水の全体","水面より上にある空気"],ansIdx:2,steps:["ふく → 試験管の中の「空気」が振動する","たたく → 「ガラスと水の全体」が振動する"],why:"ふくか、たたくかで、振動するものがちがう。まず「何がふるえているか」を決める。",stumble:"カリテでは「水」を選んだ。水そのものは音を出していない。"},
+{id:"r14h",wid:"理科-14",err:"K",lvl:"L2",rate:55,intent:"水の量と音の高さ（ふく場合）",type:"choice",q:"試験管に入れる水を多くして、口をふきました。水が少ないときとくらべて、音は？",choices:["高くなる","低くなる","変わらない"],ansIdx:0,steps:["水が多い → 上の空気の部分が短い","振動するもの（空気）が短い・小さい → 高い音","たたく場合は逆：水が多いほど全体が重くなり、低い音"],why:"弦と同じ。振動するものが短い（小さい）ほど高い音。",stumble:"ふく場合とたたく場合で、答えが逆になる。"},
 {id:"r14a",wid:"理科-14",err:"K",lvl:"L1",rate:85,intent:"音が出るしくみ",type:"text",q:"音が出ているものは、細かくふるえています。\nこのふるえを何といいますか。（漢字2字）",ans:"振動",accept:["しんどう","震動"],steps:["音は、ものの振動が空気を伝わって耳にとどく"],why:"たいこの上の紙がはねるのは、まくが振動しているから。",stumble:""},
 {id:"r14b",wid:"理科-14",err:"K",lvl:"L2",rate:65,intent:"音の高さを変える3つの方法",type:"multi",q:"弦（げん）をはじいて、高い音を出すにはどうしますか。すべて 選びなさい。",choices:["弦を短くする","弦を細くする","弦を強くはる","弦を強くはじく","弦を長くする"],ansIdxs:[0,1,2],steps:["高い音：短く・細く・強くはる（1秒間に振動する回数が多い）","強くはじくと変わるのは「大きさ」"],why:"高さ＝振動の回数（速さ）、大きさ＝振動のはば。",stumble:"「強くはじく」は高さではなく大きさ。"},
 {id:"r14c",wid:"理科-14",err:"K",lvl:"L2",rate:70,intent:"音の大きさ",type:"choice",q:"同じ弦を、前より強くはじきました。音はどうなりますか。",choices:["高くなる","大きくなる（高さは変わらない）","低くなる"],ansIdx:1,steps:["強くはじく → 振動のはば（ふれはば）が大きくなる → 大きい音","弦の長さ・太さ・はり方が同じなら、高さは変わらない"],why:"大きさ＝振動のはば、高さ＝振動の回数。はじく強さで変わるのは「はば」だけ。",stumble:""},
@@ -428,6 +446,7 @@ const PROBLEMS = [
 {id:"s13h",wid:"社会-13",err:"X",lvl:"L3",rate:45,intent:"記述：時期をずらす利点＝ねだん",type:"long",q:"促成栽培や抑制栽培のように、ほかの産地と出荷の時期をずらすと、どんな良いことがありますか。",model:"ほかの産地からの出荷が少ない時期に出荷できるので、高いねだんで売れること。",rubric:["「ほかの産地の出荷が少ない時期に出せる」が入っている","「高いねだんで売れる」が入っている"],steps:["出回る量が少ない時期 → ねだんが高い","その時期をねらって出荷する"],why:"農業の記述は「ねだん（高く売れる／安い）」を入れると点になることが多い。",stumble:""},
 
 /* ================= 社会-14 肉や牛乳をつくる（予習） ================= */
+{id:"s14g",wid:"社会-14",err:"K",lvl:"L2",rate:60,intent:"カリテで「香川・徳島」と答えた問題",type:"choice",q:"たまごをとるための にわとりの飼育数が多い県の組み合わせは？",choices:["香川県・徳島県","千葉県・茨城県","石川県・福井県"],ansIdx:1,steps:["たまごは新鮮さが大事 → 大消費地（東京）に近い県で多い","千葉県・茨城県（ほかに鹿児島県なども多い）"],why:"肉用のにわとり・ぶた・肉牛は鹿児島・宮崎、乳牛は北海道、たまごは大都市の近く。理由とセットで覚える。",stumble:""},
 {id:"s14a",wid:"社会-14",err:"K",lvl:"L1",rate:85,intent:"酪農（らくのう）",type:"text",q:"乳牛を飼って、牛乳やバター・チーズなどをつくる農業を何といいますか。（漢字2字）",ans:"酪農",accept:["らくのう"],steps:["乳牛 → 牛乳・乳製品＝酪農"],why:"肉牛・ぶた・にわとりもふくめた全体は「畜産（ちくさん）」。",stumble:""},
 {id:"s14b",wid:"社会-14",err:"K",lvl:"L1",rate:92,intent:"乳牛の産地",type:"choice",q:"乳牛の飼育頭数が日本一なのは？",choices:["北海道","鹿児島県","栃木県"],ansIdx:0,steps:["乳牛：北海道が全国の半分以上","すずしい気候と広い牧草地"],why:"北海道は、すずしい気候と広い牧草地があり、乳牛を飼うのに向いている。",stumble:""},
 {id:"s14c",wid:"社会-14",err:"K",lvl:"L2",rate:70,intent:"ぶたの産地（2つ選ぶ）",type:"multi",q:"ぶたの飼育がさかんな県を すべて 選びなさい。",choices:["鹿児島県","宮崎県","新潟県","香川県"],ansIdxs:[0,1],steps:["ぶた：鹿児島県・宮崎県（・北海道）","肉牛：北海道・鹿児島県・宮崎県"],why:"九州南部（鹿児島・宮崎）は畜産がさかん。",stumble:""},
@@ -546,11 +565,11 @@ function bumpStreak(){const t=today();if(st.last!==t){st.streak+=1;st.last=t;sav
 /* ---------- ミッション生成（間隔反復＋新規＋交互練習） ---------- */
 function dueItems(){const t=today();return PROBLEMS.filter(p=>{const x=st.items[p.id];return x&&x.due&&x.due<=t&&!mastered(p.id);}).sort((a,b)=>st.items[a.id].due.localeCompare(st.items[b.id].due));}
 function unlockedLvl(wid){let mx=0;PROBLEMS.filter(p=>p.wid===wid).forEach(p=>{const x=st.items[p.id];if(x&&x.ok>0)mx=Math.max(mx,lvlN(p.lvl));});return mx+1;}
-function newCandidates(){const pr0={P1:0,P2:1,P3:2,P4:3};const preOn=daysBetween(today(),KARITE_DATE)>=0;const pr=new Proxy({},{get:(_,k)=>pr0[k]});const prW=w=>(w.pre&&preOn)?0.5:pr0[w.pri];const last2=beforeExam()&&daysToExam()<=2;return PROBLEMS.filter(p=>!st.items[p.id]).filter(p=>lvlN(p.lvl)<=unlockedLvl(p.wid)).filter(p=>!(last2&&lvlN(p.lvl)>=3)).sort((a,b)=>prW(W(a.wid))-prW(W(b.wid))||lvlN(a.lvl)-lvlN(b.lvl));}
+function newCandidates(){const pr0={P0:-1,P1:0,P2:1,P3:2,P4:3};const preOn=daysBetween(today(),KARITE_DATE)>=0;const pr=new Proxy({},{get:(_,k)=>pr0[k]});const prW=w=>(w.pre&&preOn)?0.5:pr0[w.pri];const last2=beforeExam()&&daysToExam()<=2;return PROBLEMS.filter(p=>!st.items[p.id]).filter(p=>lvlN(p.lvl)<=unlockedLvl(p.wid)).filter(p=>!(last2&&lvlN(p.lvl)>=3)).sort((a,b)=>prW(W(a.wid))-prW(W(b.wid))||lvlN(a.lvl)-lvlN(b.lvl));}
 function interleave(ids){const by={};ids.forEach(id=>{(by[subOf(P(id))]=by[subOf(P(id))]||[]).push(id);});const out=[];const keys=Object.keys(by);let i=0;while(out.length<ids.length){const k=keys[i%keys.length];if(by[k].length)out.push(by[k].shift());i++;}return out;}
 function buildMission(n){const due=dueItems().map(p=>p.id);const takeDue=due.slice(0,Math.ceil(n/2));const seenWids=new Set(takeDue.map(id=>P(id).wid));const cand=newCandidates();const picked=[];
   // 新規は単元を分散
-  for(const p of cand){if(picked.length+takeDue.length>=n)break;if(seenWids.has(p.wid)&&cand.some(q=>!seenWids.has(q.wid)&&!picked.includes(q)))continue;picked.push(p);seenWids.add(p.wid);}
+  for(const p of cand){if(picked.length+takeDue.length>=n)break;if(seenWids.has(p.wid)&&!(W(p.wid).pri==="P0"&&picked.filter(q=>W(q.wid).pri==="P0").length<4)&&cand.some(q=>!seenWids.has(q.wid)&&!picked.includes(q)))continue;picked.push(p);seenWids.add(p.wid);}
   let ids=[...takeDue,...picked.map(p=>p.id)];
   if(ids.length<n){for(const id of due.slice(takeDue.length)){if(ids.length>=n)break;ids.push(id);}}
   if(ids.length<n){for(const p of PROBLEMS.filter(p=>!mastered(p.id)&&!ids.includes(p.id)).sort((a,b)=>(st.items[a.id]?.ok||0)-(st.items[b.id]?.ok||0))){if(ids.length>=n)break;ids.push(p.id);}}
@@ -576,7 +595,7 @@ function renderHome(){const lp=lvProg(st.xp);$('hLv').textContent=lvOf(st.xp);$(
   $('startBtn').textContent=done>=plan.ids.length?"今日の分はクリア！ もう少しやる ▶":done?"つづきから ▶":`スタート ▶（${plan.ids.length}問・約${Math.round(plan.ids.length*1.2)}分）`;
   const redo=redoIds();$('redoN').textContent=redo.length?`(${redo.length})`:"";
   const box=$('missionBox');const d=due;const kd=daysBetween(today(),KARITE_DATE);
-  const phase=dte>7?(kd>=0?"いまは「第11・12回のまちがい直し」と「第13・14回の予習」の時期。":"第11〜14回をひととおり回す時期。"):dte>2?"ラスト1週間。新しい問題はあと少し、復習がメイン。":dte>0?"ラスト2日は復習だけ。新しいむずかしい問題はやらない。早くねる！":dte===0?"今日は本番。下の「テストの日の作戦」を1回読んでから出発！":"テストが終わったら、まちがえた問題をここで直そう。";
+  const phase=dte>7?(kd>=0?"いまは「第11・12回のまちがい直し」と「第13・14回の予習」の時期。":"第11〜14回をひととおり回す時期。"):dte>2?"ラスト1週間。🔥「12/5カリテの直し」が先に出るよ。あとは復習がメイン。":dte>0?"ラスト2日は復習だけ。新しいむずかしい問題はやらない。早くねる！":dte===0?"今日は本番。下の「テストの日の作戦」を1回読んでから出発！":"テストが終わったら、まちがえた問題をここで直そう。";
   box.innerHTML=`<b>📌 今日のねらい</b><br>${phase}<br>${done>=plan.ids.length?"今日のミッション達成！明日また「復習」が出てくるから、忘れる前にもう一度会える。":d?`復習 ${Math.min(d,Math.ceil(plan.ids.length/2))}問（忘れかけを取り戻すのがいちばん効く）＋ 新しい問題。`:"新しい問題からスタート。L1で「できる」を作ってからL2へ。"}<br><span class="muted" style="color:inherit;opacity:.85">まちがえてもXPは減らない。答えを見る前に、自分で書くのがルール。</span>`;
   renderSeg();}
 function redoIds(){return PROBLEMS.filter(p=>{const x=st.items[p.id];return x&&x.hist.length&&!x.hist[x.hist.length-1].ok;}).map(p=>p.id);}
