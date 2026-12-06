@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>きみのパワーアップレポート（組分け第8回にむけて）</title>
+<style>
+:root{--bg:#F6F7FF;--card:#fff;--text:#22253A;--sub:#6A708A;--pri:#5B6CFF;--pri2:#8A5CF6;--acc:#FF7A59;--ok:#1FA877;--okbg:#E4F8EF;--warn:#F5A300;--warnbg:#FFF4D6;--ng:#F0577F;--ngbg:#FFE9EF;--line:rgba(30,30,60,.10);}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:17px;line-height:1.85;letter-spacing:.01em;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:14px 14px 60px}
+rt{font-size:.55em;color:var(--sub)}
+h1{font-size:26px;line-height:1.4;font-weight:900}
+h2{font-size:22px;font-weight:900;margin:34px 4px 12px;line-height:1.45}
+h2 .no{display:inline-block;background:var(--pri);color:#fff;border-radius:10px;padding:0 10px;margin-right:8px;font-size:16px;vertical-align:3px}
+h3{font-size:18px;font-weight:800;margin-bottom:6px;line-height:1.5}
+p{margin:6px 0}
+.hero{background:linear-gradient(135deg,#5B6CFF,#8A5CF6 60%,#FF7A59 130%);color:#fff;border-radius:26px;padding:24px 22px;box-shadow:0 10px 28px rgba(60,60,140,.25)}
+.hero p{opacity:.95}
+.hero .chip{display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:3px 14px;font-weight:800;font-size:14px;margin-bottom:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin:12px 0;box-shadow:0 6px 18px rgba(50,60,120,.07);break-inside:avoid}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;break-inside:avoid}
+.stat .em{font-size:26px;line-height:1}
+.stat b.n{display:block;font-size:30px;font-weight:900;color:var(--pri);line-height:1.2;margin-top:4px}
+.stat b.n small{font-size:15px;color:var(--text);font-weight:800}
+.stat .t{font-weight:800;font-size:15px;line-height:1.5}
+.stat .d{font-size:13.5px;color:var(--sub);line-height:1.6;margin-top:2px}
+.big{background:linear-gradient(135deg,#FFF6D8,#FFE7C2);border:2px solid #FFD27A;border-radius:22px;padding:18px;margin:12px 0;break-inside:avoid}
+.big h3{font-size:20px}
+.key{font-weight:900;background:linear-gradient(transparent 62%,#FFE27A 62%)}
+.treasure{width:100%;border-collapse:collapse;margin-top:8px;font-size:15.5px}
+.treasure td{padding:8px 6px;border-bottom:1px dashed var(--line);vertical-align:top;line-height:1.6}
+.treasure td:last-child{text-align:right;font-weight:900;color:var(--acc);white-space:nowrap}
+.treasure tr.sum td{border:none;font-size:18px;font-weight:900;padding-top:12px}
+.bar{height:26px;border-radius:999px;background:#E9EBF7;overflow:hidden;display:flex;margin:10px 0 4px}
+.bar i{display:block;height:100%}
+.legend{font-size:13.5px;color:var(--sub);display:flex;gap:14px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.op{border-left:7px solid var(--pri)}
+.op .tag{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--pri);border-radius:999px;padding:1px 12px;margin-bottom:6px}
+.op .pts{float:right;font-weight:900;color:var(--acc);font-size:15px}
+.what,.how,.say{border-radius:14px;padding:12px 14px;margin:10px 0}
+.what{background:var(--ngbg)} .how{background:var(--okbg)} .say{background:var(--warnbg);font-weight:800}
+.what b.l,.how b.l,.say b.l{display:block;font-size:13.5px;letter-spacing:.06em;margin-bottom:2px}
+.what b.l{color:var(--ng)} .how b.l{color:var(--ok)} .say b.l{color:#9A6A00}
+ol.steps{padding-left:0;list-style:none;counter-reset:s;margin-top:4px}
+ol.steps li{counter-increment:s;position:relative;padding-left:34px;margin:6px 0;line-height:1.75}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:3px;width:25px;height:25px;border-radius:50%;background:var(--ok);color:#fff;font-weight:900;font-size:14px;display:flex;align-items:center;justify-content:center}
+.eq{font-family:"Noto Sans JP",system-ui,sans-serif;font-weight:800;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;display:block;margin:6px 0;font-size:16.5px;line-height:2}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.78em;line-height:1.15;margin:0 2px}
+.fr i{font-style:normal;border-bottom:1.6px solid currentColor;padding:0 3px}
+.fr b{font-weight:inherit;padding:0 3px}
+.app{font-size:14px;color:var(--pri);font-weight:800;margin-top:6px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;font-size:15px;line-height:1.7;break-inside:avoid}
+.mini b.h{display:block;font-size:13px;color:var(--pri);letter-spacing:.05em}
+table.week{width:100%;border-collapse:collapse;font-size:15.5px}
+table.week td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.65}
+table.week td:first-child{white-space:nowrap;font-weight:900;color:var(--pri);width:86px}
+table.week tr.last td{background:var(--warnbg)} table.week tr.exam td{background:var(--okbg);font-weight:800}
+.cards5{display:grid;gap:8px}
+.cards5 div{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid var(--pri);border-radius:16px;padding:12px 14px;font-weight:800;line-height:1.55;break-inside:avoid}
+.cards5 div span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--pri);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900}
+.note{font-size:14px;color:var(--sub);line-height:1.75}
+.parent{background:#EEF0FA;border-radius:18px;padding:16px;font-size:14.5px;line-height:1.8;margin-top:30px;break-inside:avoid}
+.parent h3{font-size:16px}
+.parent ul{padding-left:20px}
+svg text{font-family:inherit}
+@media (max-width:440px){.grid,.mini{grid-template-columns:1fr}}
+@media print{body{background:#fff;font-size:12.5pt}main{max-width:none;padding:0}.hero{box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card,.stat,.big,.what,.how,.say,.cards5 div,table.week tr td,.parent{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<main>
+<p style="margin:0 4px 10px"><a href="./" style="font-weight:800;color:#5B6CFF;text-decoration:none">← アプリにもどる</a></p>
+
+<section class="hero">
+  <span class="chip">組分けテスト第8回（12月13日）にむけて</span>
+  <h1>きみの<br>パワーアップ レポート</h1>
+  <p>2月からのテスト19回、ぜんぶで2,147問。きみが書いた答えを1問ずつ見て、このレポートを作ったよ。</p>
+  <p>先に答えを言うね。<b>きみには、もう点を取る力がある。</b>あとは「取り方」を5つ直すだけ。</p>
+</section>
+
+<h2><span class="no">1</span>データが教えてくれた、きみの強み</h2>
+<div class="grid">
+  <div class="stat"><div class="em">🎯</div><b class="n">17問中16問<small> 正解</small></b><div class="t">算数は、書けば当たる</div><div class="d">組分け第7回で、答えを書いた問題の結果。11月のカリテも13問書いて12問正解。手を動かした問題は、ほとんど合っている。</div></div>
+  <div class="stat"><div class="em">✏️</div><b class="n">89問中84問<small> 正解</small></b><div class="t">漢字は安定の得点源</div><div class="d">9月からの漢字の書き取り。コツコツ練習した分が、そのまま点になっている。</div></div>
+  <div class="stat"><div class="em">🔬</div><b class="n">50点<small> ／50点</small></b><div class="t">理科で満点を取った</div><div class="d">10月のカリテ（下 第8・9回）。計算問題のばねも、流れる水も、最後の1問まで全部書いて全部正解。</div></div>
+  <div class="stat"><div class="em">⏱️</div><b class="n">0問</b><div class="t">時間切れの白紙が消えた</div><div class="d">組分け第7回は「解けるはずなのに白紙」が0問。夏までいちばんの課題だったことを、自分で直せた。</div></div>
+  <div class="stat"><div class="em">📈</div><b class="n">52.9 → 59.5</b><div class="t">組分けの偏差値</div><div class="d">10月の第6回から、11月の第7回へ。1か月で6.6ポイント上がった。</div></div>
+  <div class="stat"><div class="em">🗾</div><b class="n">全問正解</b><div class="t">苦手だった都道府県</div><div class="d">11月のカリテの大問3（中国・四国地方）。夏までは平均より下だった分野が、今は平均より上。</div></div>
+</div>
+
+<div class="card">
+  <h3>組分けテストの歩み</h3>
+  <svg viewBox="0 0 640 210" width="100%" role="img" aria-label="組分けテスト7回分の偏差値のグラフ">
+    <g stroke="#E3E6F3" stroke-width="1"><line x1="50" y1="30" x2="620" y2="30"/><line x1="50" y1="80" x2="620" y2="80"/><line x1="50" y1="130" x2="620" y2="130"/></g>
+    <g fill="#6A708A" font-size="13"><text x="14" y="35">65</text><text x="14" y="85">60</text><text x="14" y="135">55</text></g>
+    <polyline fill="none" stroke="#C8CCE6" stroke-width="4" stroke-linejoin="round" points="80,112 170,124 260,102 350,40 440,119 530,151"/>
+    <polyline fill="none" stroke="#5B6CFF" stroke-width="6" stroke-linecap="round" points="530,151 610,85"/>
+    <g fill="#C8CCE6"><circle cx="80" cy="112" r="7"/><circle cx="170" cy="124" r="7"/><circle cx="260" cy="102" r="7"/><circle cx="350" cy="40" r="7"/><circle cx="440" cy="119" r="7"/></g>
+    <circle cx="530" cy="151" r="8" fill="#5B6CFF"/><circle cx="610" cy="85" r="11" fill="#FF7A59"/>
+    <g font-size="14" font-weight="800" text-anchor="middle" fill="#22253A"><text x="80" y="98">56.8</text><text x="170" y="148">55.6</text><text x="260" y="88">57.8</text><text x="350" y="26">64.0</text><text x="440" y="105">56.1</text><text x="530" y="176">52.9</text><text x="604" y="66" fill="#FF7A59" font-size="17">59.5</text></g>
+    <g font-size="12.5" text-anchor="middle" fill="#6A708A"><text x="80" y="200">第1回</text><text x="170" y="200">第2回</text><text x="260" y="200">第3回</text><text x="350" y="200">第4回</text><text x="440" y="200">第5回</text><text x="530" y="200">第6回</text><text x="604" y="200">第7回</text></g>
+  </svg>
+  <p class="note">いちばん高かった第4回（64.0）と、ぐんと上がった第7回（59.5）は、どちらも「解けるはずなのに白紙」が0問だった回。最後まで書くと、きみの点は上がる。</p>
+</div>
+
+<h2><span class="no">2</span>いちばん大事な発見</h2>
+<div class="big">
+  <h3>むずかしい問題を1問もふやさなくても、<span class="key">あと56点</span>ひろえた。</h3>
+  <p>11月のカリテ（下 第11・12回）は 219点。落とした81点を1問ずつ調べたら、そのうち56点は<b>「やり方を知っているのに落とした点」</b>だった。</p>
+  <div class="bar"><i style="width:73%;background:#5B6CFF"></i><i style="width:18.7%;background:#FF7A59"></i></div>
+  <div class="legend"><span style="--c:#5B6CFF">取れた点 219</span><span style="--c:#FF7A59">ひろえた点 56</span><span style="--c:#E9EBF7">本当にむずかしかった点 25</span></div>
+  <table class="treasure">
+    <tr><td>🧮 計算の<ruby>逆算<rt>ぎゃくさん</rt></ruby>を白紙にした（みんなの正答率86%）</td><td>6点</td></tr>
+    <tr><td>🧊 <ruby>展開図<rt>てんかいず</rt></ruby>で、使わない辺を使った</td><td>6点</td></tr>
+    <tr><td>📄 算数の大問5・6の(1)に手をつけなかった</td><td>10点</td></tr>
+    <tr><td>✍️ 10点の<ruby>記述<rt>きじゅつ</rt></ruby>が白紙（前の文を写せば点になる問題）</td><td>10点</td></tr>
+    <tr><td>🔎 ぬき出しで「。」を入れた／すぐ前を見なかった</td><td>9点</td></tr>
+    <tr><td>📚 「はびこる」と「すたれる」を入れちがえた</td><td>2点</td></tr>
+    <tr><td>🌙 月の「同じ時刻」と「月の海」</td><td>5点</td></tr>
+    <tr><td>🌾 社会の用語・「正しくないもの」・理由の記述</td><td>8点</td></tr>
+    <tr class="sum"><td>合計</td><td>56点</td></tr>
+  </table>
+  <p>つまり、きみのまちがいの正体は<span class="key">「むずかしいから」ではなく「手順」と「白紙」</span>。手順は、練習すれば必ず直せる。だからこのレポートは、5つの作戦にしぼってある。</p>
+</div>
+
+<h2><span class="no">3</span>5つの作戦</h2>
+
+<div class="card op">
+  <span class="tag">作戦1</span><span class="pts">算数・毎回出る</span>
+  <h3>計算は「手順を書く」だけで止まる</h3>
+  <div class="what"><b class="l">どうまちがえた？</b>9月から、計算だけで8問落とした。計算力が落ちたわけではなく、まちがい方が4つの型に決まっている。</div>
+
+  <div class="how"><b class="l">型① <ruby>逆算<rt>ぎゃくさん</rt></ruby>（11月のカリテで白紙）</b>
+    <span class="eq">567 −（567 ÷ □ − 3）× 19 − 12 ＝ 99</span>
+    <ol class="steps">
+      <li>（　）×19 を1つの「かたまり」と見る。<br>567 − かたまり − 12 ＝ 99　→　かたまり ＝ 567 − 12 − 99 ＝ <b>456</b></li>
+      <li>（567÷□−3）× 19 ＝ 456　→　567÷□−3 ＝ 456 ÷ 19 ＝ <b>24</b></li>
+      <li>567 ÷ □ ＝ 24 ＋ 3 ＝ <b>27</b></li>
+      <li>□ ＝ 567 ÷ 27 ＝ <b>21</b></li>
+    </ol>
+    長く見えても、1回に1つずつほどくだけ。4行で6点。
+  </div>
+  <div class="how"><b class="l">型② <ruby>帯分数<rt>たいぶんすう</rt></ruby>のかけ算（組分け第6回）</b>
+    <span class="eq">2<span class="fr"><i>2</i><b>5</b></span> × 3<span class="fr"><i>3</i><b>4</b></span>　→　まず<ruby>仮分数<rt>かぶんすう</rt></ruby>に：<span class="fr"><i>12</i><b>5</b></span> × <span class="fr"><i>15</i><b>4</b></span> ＝ 9</span>
+    きみは 2×3＝6、分数どうしで <span class="fr"><i>3</i><b>10</b></span> と分けてかけた。かけ算・わり算は、帯分数のままではできない。
+  </div>
+  <div class="how"><b class="l">型③ 計算の順番（組分け第6回・みんなの正答率91%）</b>
+    <span class="eq">24 ＋ 156 ÷ 12　→　÷が先：156 ÷ 12 ＝ 13、24 ＋ 13 ＝ 37</span>
+    はじめる前に、×と÷のところに下線を引く。
+  </div>
+  <div class="how"><b class="l">型④ わる向き（組分け第7回）</b>
+    「6Lで 6<span class="fr"><i>3</i><b>8</b></span>kg。1Lは何kg？」→ 知りたいのは kg だから、kg を L でわる。
+    <span class="eq">6<span class="fr"><i>3</i><b>8</b></span> ÷ 6 ＝ <span class="fr"><i>51</i><b>8</b></span> × <span class="fr"><i>1</i><b>6</b></span> ＝ 1<span class="fr"><i>1</i><b>16</b></span> kg</span>
+  </div>
+  <div class="say"><b class="l">合言葉</b>逆算は番号をふる。帯分数は仮分数に。×÷に下線。答えの前に「約分できる？」</div>
+  <div class="app">📱 アプリ：🧮 計算（逆算・分数）の7問。同じ7問を、ちがう日に3回正解するのが目標。</div>
+</div>
+
+<div class="card op">
+  <span class="tag">作戦2</span><span class="pts">算数・10点以上</span>
+  <h3>うしろの大問も、(1)は必ず書く</h3>
+  <div class="what"><b class="l">どうまちがえた？</b>11月のカリテは、大問5と6の4問がぜんぶ白紙。でも(1)は、半分以上の子が正解している問題だった。大問3と4は全問正解していたから、力は足りている。</div>
+  <div class="how"><b class="l">こう解く：てんびんの問題（大問6(1)）</b>
+    図を見たら、まず式に書く。
+    <span class="eq">ア×3 ＝ イ ＋ ウ　…①　　　ア×2 ＋ ウ ＝ イ　…②</span>
+    <ol class="steps">
+      <li>①の「イ」を、②の「ア×2＋ウ」と入れかえる。<br>ア×3 ＝ ア×2 ＋ ウ ＋ ウ</li>
+      <li>両がわから ア×2 を取る。　ア×1 ＝ ウ×2</li>
+      <li>答え：アは ウ2個とつり合う。</li>
+    </ol>
+    これは、大問2できみが全問正解した<ruby>消去算<rt>しょうきょざん</rt></ruby>と同じ考え方。図が式に変わっただけ。
+  </div>
+  <div class="how"><b class="l">こう解く：<ruby>展開図<rt>てんかいず</rt></ruby>の問題（大問5(1)、大問2(3)）</b>
+    <ol class="steps">
+      <li><ruby>底面<rt>ていめん</rt></ruby>（同じ形の2まい）に色をぬる。のこりの長方形が側面。</li>
+      <li>側面の面積 ÷ 高さ ＝ 底面の辺の長さ。大問5(1)は 72 ÷ 8 ＝ 9cm で終わり。</li>
+      <li>三角形の面積に使うのは、直角をはさむ2つの辺だけ。ななめの辺は使わない。<br>大問2(3)は 8 × 6 ÷ 2 × 4 ＝ 96。きみの答え「80」は、ななめの10cmを使った数。</li>
+    </ol>
+  </div>
+  <div class="say"><b class="l">合言葉</b>(1)は書く。(2)は30秒考えて、手が動かなければ次の大問の(1)へ。</div>
+  <div class="app">📱 アプリ：🧊 角柱と円柱、⚖️ 消去算、🏁 さいごまで行く練習</div>
+</div>
+
+<div class="card op">
+  <span class="tag">作戦3</span><span class="pts">国語・10〜20点</span>
+  <h3><ruby>記述<rt>きじゅつ</rt></ruby>は「文末 → 結論 → 白紙にしない」</h3>
+  <div class="what"><b class="l">どうまちがえた？</b>きみは、答えの場所は正しく見つけている。でも、本文を前から写して字数がなくなり、いちばん大事な最後の部分が入らない（12点中3点）。10点の記述を白紙にした回もある。</div>
+  <div class="how"><b class="l">こう書く</b>
+    <ol class="steps">
+      <li><b>文末を先に決める。</b>「どういうこと？」→「〜ということ。」／「なぜ？」→「〜から。」／「どんなこと？」→「〜こと。」</li>
+      <li><b><ruby>結論<rt>けつろん</rt></ruby>を先に入れる。</b>「だから」「つまり」「〜のだ」のあとにある文が結論。11月の問五は、「だから〜と願っていた」という最後の部分がぬけていた。</li>
+      <li><b>くわしい例はけずる。</b>字数が足りないときは、例を短くして結論を残す。</li>
+      <li><b>白紙にしない。</b>「それ」「そう」の中身は、すぐ前の文にある。11月の問八は、前の2文を「〜こと。」でつなぐだけで10点だった。</li>
+    </ol>
+  </div>
+  <div class="say"><b class="l">合言葉</b>文末から書く。「だから」のあとを入れる。1行でも書く。</div>
+  <div class="app">📱 アプリ：✍️ 記述「どういうこと」の5問。書いたあと、3つのチェックらんを自分でたしかめる。</div>
+</div>
+
+<div class="card op">
+  <span class="tag">作戦4</span><span class="pts">国語・9点</span>
+  <h3>ぬき出しは「数える・つなげる・もどる」</h3>
+  <div class="what"><b class="l">どうまちがえた？</b>11月のカリテでは、場所が合っていたのに「。」を入れて6点を落とした。9月からのぬき出し23問のうち、白紙が5問ある。</div>
+  <div class="how"><b class="l">こう解く</b>
+    <ol class="steps">
+      <li><b>数える。</b>「17字」と書いてあったら、指で17まで数える。「、」は1字。文の終わりの「。」は入れない。</li>
+      <li><b>つなげて読む。</b>解答らんの下に「ということ」とあれば、答えのあとに「ということ」をつけて読み、「〜。ということ」のように変になっていないかたしかめる。</li>
+      <li><b>すぐ前から見る。</b>「そんな」「それ」が指すものは、まず直前の文。</li>
+      <li><b>もどる。</b>30秒さがして見つからなければ、問題番号に○をつけて先へ。さいごに○へもどる。</li>
+    </ol>
+  </div>
+  <div class="say"><b class="l">合言葉</b>字数を数える。「。」は入れない。○をつけてもどる。</div>
+  <div class="app">📱 アプリ：🔎 ぬき出しの4問。「。」まで見るきびしい採点になっている。</div>
+</div>
+
+<div class="card op">
+  <span class="tag">作戦5</span><span class="pts">理科・社会・13点</span>
+  <h3>問題文に線を引くと、読み落としが消える</h3>
+  <div class="what"><b class="l">どうまちがえた？</b>知っているのに、問題の言葉を読み落として失点している。理科は「同じ時刻」、社会は「正しくないもの」。</div>
+  <div class="how"><b class="l">🌙 月：「同じ時刻」と書いてあったら「東」</b>
+    <svg viewBox="0 0 360 178" width="100%" style="max-width:440px;display:block;margin:6px auto" role="img" aria-label="同じ時刻に見た月は毎日少しずつ東へずれる図">
+      <path d="M20 146 Q180 -50 340 146" fill="none" stroke="#C8CCE6" stroke-width="2.5" stroke-dasharray="5 6"/>
+      <line x1="12" y1="146" x2="348" y2="146" stroke="#22253A" stroke-width="3"/>
+      <g font-size="16" font-weight="800" fill="#22253A" text-anchor="middle"><text x="30" y="170">東</text><text x="180" y="170">南</text><text x="330" y="170">西</text></g>
+      <circle cx="180" cy="50" r="16" fill="#FFD54A" stroke="#F5A300" stroke-width="2"/><text x="180" y="24" font-size="14" font-weight="800" text-anchor="middle" fill="#22253A">1日目</text>
+      <circle cx="128" cy="62" r="16" fill="#FFE896" stroke="#F5A300" stroke-width="2"/><text x="128" y="36" font-size="14" font-weight="800" text-anchor="middle" fill="#22253A">2日目</text>
+      <circle cx="80" cy="84" r="16" fill="#FFF3C4" stroke="#F5A300" stroke-width="2"/><text x="76" y="58" font-size="14" font-weight="800" text-anchor="middle" fill="#22253A">3日目</text>
+      <path d="M176 104 H112 m9 -7 l-9 7 l9 7" fill="none" stroke="#FF7A59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="150" y="128" font-size="15" font-weight="800" text-anchor="middle" fill="#FF7A59">毎日 東へ約12度</text>
+    </svg>
+    1日の中では、月は東から西へ動く。でも、<b>毎日同じ時刻にくらべると、少しずつ東へずれる。</b>だから月の出は、毎日50分ずつおそくなる。きみは「西」と答えた。<br>
+    もう1つ。月の暗く見えるところは「月の海」。名前は海でも、水はない。
+  </div>
+  <div class="how"><b class="l">🌾 社会：3つのきまり</b>
+    <ol class="steps">
+      <li><b>「正しくないもの」に線を引く。</b>正しい文に○をつけて、のこった1つを選ぶ。11月は、正しい文を選んでしまった。</li>
+      <li><b>「なぜ<ruby>輸入<rt>ゆにゅう</rt></ruby>するの？」の答えは、ねだん。</b>「外国産のほうが安いから。」広い畑で、大きな機械を使って、たくさん作るから安い。小麦も大豆も同じ答えでいい。</li>
+      <li><b>用語は漢字で1回書いておく。</b><ruby>有機<rt>ゆうき</rt></ruby>さいばい、転作、単作、<ruby>促成<rt>そくせい</rt></ruby>さいばい、<ruby>酪農<rt>らくのう</rt></ruby>。</li>
+    </ol>
+  </div>
+  <div class="say"><b class="l">合言葉</b>「正しくないもの」「同じ時刻」「すべて」に線。理由は、ねだん。</div>
+  <div class="app">📱 アプリ：🌙 月、🍵 畑の作物、🌾 米づくり、🗾 一問一答ドリル</div>
+</div>
+
+<h2><span class="no">4</span>新しい単元（第13・14回）のひとことメモ</h2>
+<div class="mini">
+  <div><b class="h">算数・速さ</b>道のり ＝ 速さ × 時間。時速を秒速にするときは、kmをmに直して ÷3600。</div>
+  <div><b class="h">算数・平均</b>平均 × 個数 ＝ 合計。平均の問題は、まず合計に直す。</div>
+  <div><b class="h">理科・物の燃え方</b>温度が高いのは外がわ（<ruby>外炎<rt>がいえん</rt></ruby>）。明るいのはまん中（<ruby>内炎<rt>ないえん</rt></ruby>）。燃えるには、燃える物・酸素・温度。</div>
+  <div><b class="h">理科・音</b>高い音は、短く・細く・強くはる。強くはじくと大きくなる。速さは秒速340m。</div>
+  <div><b class="h">社会・野菜</b>早く出すのが促成さいばい（高知・宮崎）。おそく出すのが<ruby>抑制<rt>よくせい</rt></ruby>さいばい（長野・群馬の高原）。</div>
+  <div><b class="h">社会・くだものと肉</b>りんごは青森、みかんは和歌山、ぶどう・ももは山梨。乳牛は北海道、ぶたは鹿児島・宮崎。</div>
+</div>
+<p class="note">きのう（12月5日）のカリテの答案が返ってきたら、まちがえた問題をアプリに足せるよ。</p>
+
+<h2><span class="no">5</span>あと7日の進め方</h2>
+<div class="card">
+  <p>1日15〜20分。アプリの「今日のミッション」が、その日にやる問題を自動でえらんでくれる。下は、その日とくに意識すること。</p>
+  <table class="week">
+    <tr><td>12/6（日）</td><td>このレポートを読む。アプリのミッション。逆算を紙で1問。</td></tr>
+    <tr><td>12/7（月）</td><td><b>作戦1</b>　🧮 計算の7問。式は紙に書く。</td></tr>
+    <tr><td>12/8（火）</td><td><b>作戦2</b>　🧊 角柱と円柱、⚖️ 消去算。🏁 さいごまで行く練習を1回。</td></tr>
+    <tr><td>12/9（水）</td><td><b>作戦3・4</b>　✍️ 記述と 🔎 ぬき出し。文末から書く。</td></tr>
+    <tr><td>12/10（木）</td><td><b>作戦5</b>　🌙 月と社会。第13・14回のまちがい直し。</td></tr>
+    <tr><td>12/11（金）</td><td>🏁 さいごまで行く練習。🔁 もう一回ボックスを空にする。</td></tr>
+    <tr class="last"><td>12/12（土）</td><td>復習だけ。新しい問題はやらない。下の合言葉を読んで、早くねる。</td></tr>
+    <tr class="exam"><td>12/13（日）</td><td>本番。合言葉を1回読んでから出発！</td></tr>
+  </table>
+</div>
+
+<h2><span class="no">6</span>本番の合言葉（切り取って筆箱へ）</h2>
+<div class="cards5">
+  <div><span>1</span>大問1は全部うめる。逆算は番号、帯分数は仮分数。</div>
+  <div><span>2</span>うしろの大問も、(1)は必ず書く。</div>
+  <div><span>3</span>とばしたら○。さいごに○へもどる。</div>
+  <div><span>4</span>記述は文末から。「だから」のあとを入れる。白紙にしない。</div>
+  <div><span>5</span>線を引く。「正しくないもの」「同じ時刻」「○字」。</div>
+</div>
+
+<div class="card" style="margin-top:18px">
+  <h3>さいごに</h3>
+  <p>きみは、夏までいちばんの課題だった「時間切れの白紙」を、秋に自分で直した。直すと決めたことを、本当に直せる人だということ。今回の5つは、あのときより小さい。</p>
+  <p>テストで見るのは、点数より先に3つだけでいい。<b>大問1を全部うめたか。うしろの大問の(1)を書いたか。記述を白紙にしなかったか。</b>この3つができたら、作戦は成功。</p>
+</div>
+
+<div class="parent">
+  <h3>おうちの方へ</h3>
+  <ul>
+    <li>このレポートは、11月21日のカリテ（下 第11・12回）までの答案にもとづいています。12月5日のカリテ（下 第13・14回）は入っていません。</li>
+    <li>「56点」は11月のカリテで手順により取れた可能性のある点の合計で、次回の得点を約束するものではありません。</li>
+    <li>声かけは、結果より行動に。「逆算に番号をふっていたね」「記述を最後まで書いたね」のように、やったことを具体的に伝えると続きやすくなります。</li>
+    <li>テスト後は、点数の前に本文の「3つ」を答案で確認してください。くわしい根拠は「事前分析レポート」にあります。</li>
+  </ul>
+</div>
+
+</main>
+</body>
+</html>
